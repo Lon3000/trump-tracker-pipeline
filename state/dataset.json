@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-16T22:57:06.360Z",
+ "generatedAt": "2026-11-24T23:08:16.556Z",
  "totals": {
   "txCount": 8871,
   "buyCount": 5036,
   "sellCount": 3835,
-  "uniqueTickers": 1419
+  "uniqueTickers": 1420
  },
  "stocks": {
   "VOO": {
@@ -90041,15 +90041,6 @@
      "rawDescription": "Federated Hermes Government Obligations Fund"
     },
     {
-     "date": "2026-06-18",
-     "type": "purchase",
-     "amount": "$100,001 - $250,000",
-     "mid": 175000.5,
-     "low": 100001,
-     "high": 250000,
-     "rawDescription": "QUALM INC"
-    },
-    {
      "date": "2026-06-01",
      "type": "sale",
      "amount": "$250,001 - $500,000",
@@ -100593,6 +100584,22 @@
      "low": 15001,
      "high": 50000,
      "rawDescription": "Space Expl Technologies Corp"
+    }
+   ]
+  },
+  "QUALM": {
+   "ticker": "QUALM",
+   "name": "QUALM INC",
+   "sector": "",
+   "transactions": [
+    {
+     "date": "2026-06-18",
+     "type": "purchase",
+     "amount": "$100,001 - $250,000",
+     "mid": 175000.5,
+     "low": 100001,
+     "high": 250000,
+     "rawDescription": "QUALM INC"
     }
    ]
   }
