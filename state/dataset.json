@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-01T04:15:09.523Z",
+ "generatedAt": "2026-12-08T19:39:13.678Z",
  "totals": {
   "txCount": 9611,
   "buyCount": 5521,
   "sellCount": 4090,
-  "uniqueTickers": 1439
+  "uniqueTickers": 1440
  },
  "stocks": {
   "VOO": {
@@ -97727,24 +97727,6 @@
      "rawDescription": "SAN ANTONIO TX COMBINATION TAX REV CTF OBLIG 2024 DB B/E 5.00% Due Feb 1, 2028"
     },
     {
-     "date": "2026-09-09",
-     "type": "purchase",
-     "amount": "$1,001 - $15,000",
-     "mid": 8000.5,
-     "low": 1001,
-     "high": 15000,
-     "rawDescription": "SPACE EXPLORATION TECHNOLOGIES CORP"
-    },
-    {
-     "date": "2026-09-09",
-     "type": "sale",
-     "amount": "$1,001 - $15,000",
-     "mid": 8000.5,
-     "low": 1001,
-     "high": 15000,
-     "rawDescription": "CEREBRAS SYSTEMS INC"
-    },
-    {
      "date": "2026-09-01",
      "type": "sale",
      "amount": "$15,001 - $50,000",
@@ -103444,6 +103426,15 @@
      "low": 1001,
      "high": 15000,
      "rawDescription": "CEREBRAS SYSTEMS INC CLA"
+    },
+    {
+     "date": "2026-09-09",
+     "type": "sale",
+     "amount": "$1,001 - $15,000",
+     "mid": 8000.5,
+     "low": 1001,
+     "high": 15000,
+     "rawDescription": "CEREBRAS SYSTEMS INC"
     }
    ]
   },
@@ -107393,6 +107384,22 @@
      "low": 1001,
      "high": 15000,
      "rawDescription": "MOBILITY GLOBAL INC"
+    }
+   ]
+  },
+  "SPACE": {
+   "ticker": "SPACE",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "sector": "",
+   "transactions": [
+    {
+     "date": "2026-09-09",
+     "type": "purchase",
+     "amount": "$1,001 - $15,000",
+     "mid": 8000.5,
+     "low": 1001,
+     "high": 15000,
+     "rawDescription": "SPACE EXPLORATION TECHNOLOGIES CORP"
     }
    ]
   }
