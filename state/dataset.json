@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T19:39:13.678Z",
+ "generatedAt": "2026-12-17T07:27:57.085Z",
  "totals": {
   "txCount": 9611,
   "buyCount": 5521,
@@ -45271,6 +45271,15 @@
      "low": 1001,
      "high": 15000,
      "rawDescription": "COREBRIDGE FINL INC PERP-A 6.8750%"
+    },
+    {
+     "date": "2026-09-02",
+     "type": "purchase",
+     "amount": "$50,001 - $100,000",
+     "mid": 75000.5,
+     "low": 50001,
+     "high": 100000,
+     "rawDescription": "COREBRIDGE FINL INC PERP-A 6.8750% 12/31/49"
     }
    ],
    "resolution": "exact"
@@ -63896,6 +63905,15 @@
      "low": 1000001,
      "high": 5000000,
      "rawDescription": "STATE STREET SPDR BLOOMBERG INTERNATIONAL TREASURY BOND ETF"
+    },
+    {
+     "date": "2026-09-15",
+     "type": "purchase",
+     "amount": "$15,001 - $50,000",
+     "mid": 32500.5,
+     "low": 15001,
+     "high": 50000,
+     "rawDescription": "STATE STR CORP PERP GLBL -J 6.7000% 12/31/49"
     }
    ],
    "resolution": "exact"
@@ -97855,47 +97873,11 @@
     {
      "date": "2026-09-15",
      "type": "purchase",
-     "amount": "$1,001 - $15,000",
-     "mid": 8000.5,
-     "low": 1001,
-     "high": 15000,
-     "rawDescription": "Air Lease Corp Tier I Perp 8.3460% 12/31/49"
-    },
-    {
-     "date": "2026-09-15",
-     "type": "purchase",
-     "amount": "$100,001 - $250,000",
-     "mid": 175000.5,
-     "low": 100001,
-     "high": 250000,
-     "rawDescription": "M&T Bk Corp Perp Sub Glbl 7.0670% 12/31/49"
-    },
-    {
-     "date": "2026-09-15",
-     "type": "purchase",
-     "amount": "$100,001 - $250,000",
-     "mid": 175000.5,
-     "low": 100001,
-     "high": 250000,
-     "rawDescription": "CITIZENS FINL GROUP INC PERP 6.7500% 12/31/49"
-    },
-    {
-     "date": "2026-09-15",
-     "type": "purchase",
      "amount": "$15,001 - $50,000",
      "mid": 32500.5,
      "low": 15001,
      "high": 50000,
      "rawDescription": "SCHWAB CHARLES CORP PERP SUB 4.0000%"
-    },
-    {
-     "date": "2026-09-15",
-     "type": "purchase",
-     "amount": "$15,001 - $50,000",
-     "mid": 32500.5,
-     "low": 15001,
-     "high": 50000,
-     "rawDescription": "STATE STR CORP PERP GLBL -J 6.7000% 12/31/49"
     },
     {
      "date": "2026-09-01",
@@ -97914,15 +97896,6 @@
      "low": 15001,
      "high": 50000,
      "rawDescription": "ALLY FINL INC PERP-D NT 7.1000% 12/31/49"
-    },
-    {
-     "date": "2026-09-02",
-     "type": "purchase",
-     "amount": "$50,001 - $100,000",
-     "mid": 75000.5,
-     "low": 50001,
-     "high": 100000,
-     "rawDescription": "COREBRIDGE FINL INC PERP-A 6.8750% 12/31/49"
     },
     {
      "date": "2026-09-03",
@@ -98154,7 +98127,7 @@
   },
   "AL": {
    "ticker": "AL",
-   "name": "AL",
+   "name": "Air Lease Corp Tier I Perp 8.3460% 12/31/49",
    "sector": "",
    "transactions": [
     {
@@ -98165,6 +98138,15 @@
      "low": 100001,
      "high": 250000,
      "rawDescription": "AIR LEASE CORP"
+    },
+    {
+     "date": "2026-09-15",
+     "type": "purchase",
+     "amount": "$1,001 - $15,000",
+     "mid": 8000.5,
+     "low": 1001,
+     "high": 15000,
+     "rawDescription": "Air Lease Corp Tier I Perp 8.3460% 12/31/49"
     }
    ]
   },
@@ -100300,7 +100282,7 @@
   },
   "CFG": {
    "ticker": "CFG",
-   "name": "CFG",
+   "name": "CITIZENS FINL GROUP INC PERP 6.7500% 12/31/49",
    "sector": "",
    "transactions": [
     {
@@ -100329,6 +100311,15 @@
      "low": 15001,
      "high": 50000,
      "rawDescription": "Citizens Finl Group Inc"
+    },
+    {
+     "date": "2026-09-15",
+     "type": "purchase",
+     "amount": "$100,001 - $250,000",
+     "mid": 175000.5,
+     "low": 100001,
+     "high": 250000,
+     "rawDescription": "CITIZENS FINL GROUP INC PERP 6.7500% 12/31/49"
     }
    ]
   },
@@ -100483,6 +100474,15 @@
      "low": 15001,
      "high": 50000,
      "rawDescription": "M&T BK CORP PERP SUB GLBL 3.5000%"
+    },
+    {
+     "date": "2026-09-15",
+     "type": "purchase",
+     "amount": "$100,001 - $250,000",
+     "mid": 175000.5,
+     "low": 100001,
+     "high": 250000,
+     "rawDescription": "M&T Bk Corp Perp Sub Glbl 7.0670% 12/31/49"
     }
    ]
   },
